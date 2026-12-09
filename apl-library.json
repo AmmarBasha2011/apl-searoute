@@ -1,20 +1,20 @@
 {
-  "name": "searoute",
-  "package": "searoute",
-  "version": "1.0.0",
-  "title": "مكتبة searoute — مكتبة searoute للغة APL للغة APL",
-  "description": "مكتبة searoute للغة APL. كلمات عربية للغة APL تلف حزمة searoute.",
-  "entry": "searoute_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "searoute"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "searoute"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-searoute"
+ "name": "searoute",
+ "package": "searoute",
+ "version": "1.0.0",
+ "title": "مكتبة searoute للغة APL",
+ "description": "مكتبة searoute للغة APL. كلمات عربية للغة APL تلف حزمة searoute.",
+ "entry": "searoute_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "searoute"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "searoute"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-searoute"
 }
